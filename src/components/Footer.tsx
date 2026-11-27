@@ -61,7 +61,7 @@ export default function Footer() {
 
         <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-kairos-border pt-6 sm:flex-row">
           <p className="text-xs text-white/40">
-            © Copyright 2026. Todos os direitos reservados. CNPJ 48.302.797/0001-08
+            © Copyright 2026. Todos os direitos reservados. LANDIM DIGITAL CONSULTING LTDA · CNPJ 48.302.797/0001-08
             {' · '}
             <a href="/politica-de-privacidade/" className="hover:text-white transition-colors">
               Política de Privacidade
